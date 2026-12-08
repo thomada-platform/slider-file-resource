@@ -2,7 +2,7 @@
 languages: km, en
 
 [Title]
-យើងត្រូវការព្រះយេស៊ូវ
+យើងត្រូវការព្រះយេស៊ូ
 
 [Verse 1]
 ព្រះវរបិតា ដឹកនាំយើង
@@ -29,7 +29,7 @@ When filled with joy
 In disappointment, When without hope,
 នៅពេលសប្បាយ
 When filled with joy
-យើងត្រូវការព្រះយេស៊ូវ
+យើងត្រូវការព្រះយេស៊ូ
 We need Jesus
 
 [Chorus]

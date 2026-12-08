@@ -2,10 +2,10 @@
 languages: km, en
 
 [Title]
-ខ្ញុំជឿលើព្រះយេស៊ូវ
+ខ្ញុំជឿលើព្រះយេស៊ូ
 
 [Verse]
-ខ្ញុំជឿលើព្រះយេស៊ូវ
+ខ្ញុំជឿលើព្រះយេស៊ូ
 I believe in Jesus
 ជឿថាទ្រង់ជាកូនព្រះ
 I believe He is the Son of God

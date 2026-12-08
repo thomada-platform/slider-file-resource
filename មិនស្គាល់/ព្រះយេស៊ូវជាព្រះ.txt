@@ -2,12 +2,12 @@
 languages: km, en
 
 [Title]
-ព្រះយេស៊ូវជាព្រះ
+ព្រះយេស៊ូជាព្រះ
 
 [Chorus]
-ព្រះយេស៊ូវជាព្រះ ព្រះយេស៊ូវជាព្រះ
+ព្រះយេស៊ូជាព្រះ ព្រះយេស៊ូជាព្រះ
 Jesus Christ is Lord Jesus Christ is Lord
-ព្រះយេស៊ូវជាព្រះ ព្រះយេស៊ូវជាព្រះ លើគ្រប់ទាំងសាសន៍
+ព្រះយេស៊ូជាព្រះ ព្រះយេស៊ូជាព្រះ លើគ្រប់ទាំងសាសន៍
 Jesus Christ is Lord Jesus Christ is Lord of this nation
 ទ្រង់បានគ្រងរាជ្យដោយក្តីសុចរិត
 He is enthroned on righteousness
